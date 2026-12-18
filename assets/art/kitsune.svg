@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" class="art-svg" role="img" aria-label="Crimson Kitsune — a fox-spirit pin-up in a moonlit garden">
+  <!-- SKY -->
+  <path class="cell" data-c="1" data-label="44 50" d="M0 0 H300 V760 H0 Z"/>
+  <path class="cell" data-c="1" data-label="566 56" d="M300 0 H600 V760 H300 Z"/>
+
+  <!-- MOON & CLOUDS -->
+  <circle class="cell" data-c="2" data-label="108 294" cx="300" cy="286" r="238"/>
+  <path class="cell" data-c="7" data-label="84 350" d="M30 354 C50 330 82 326 108 338 C122 306 170 300 194 322 C220 312 250 326 258 348 L258 372 L30 372 Z"/>
+  <path class="cell" data-c="7" data-label="502 396" d="M572 404 C552 380 522 374 498 386 C486 354 440 348 418 372 C394 362 366 376 358 398 L358 424 L572 424 Z"/>
+
+  <!-- STARS -->
+  <path class="cell" data-c="9" data-label="106 180" data-ls="s" d="M106 167 Q106 180 119 180 Q106 180 106 193 Q106 180 93 180 Q106 180 106 167 Z"/>
+  <path class="cell" data-c="9" data-label="508 128" data-ls="s" d="M508 114 Q508 128 522 128 Q508 128 508 142 Q508 128 494 128 Q508 128 508 114 Z"/>
+  <path class="cell" data-c="9" data-label="544 286" data-ls="s" d="M544 275 Q544 286 555 286 Q544 286 544 297 Q544 286 533 286 Q544 286 544 275 Z"/>
+  <path class="cell" data-c="9" data-label="48 512" data-ls="s" d="M48 500 Q48 512 60 512 Q48 512 48 524 Q48 512 36 512 Q48 512 48 500 Z"/>
+  <path class="cell" data-c="9" data-label="554 522" data-ls="s" d="M554 511 Q554 522 565 522 Q554 522 554 533 Q554 522 543 522 Q554 522 554 511 Z"/>
+
+  <path class="cell" data-c="9" data-label="300 24" data-ls="xs" d="M300 13 Q300 24 311 24 Q300 24 300 35 Q300 24 289 24 Q300 24 300 13 Z"/>
+
+  <!-- MAPLE LEAVES -->
+  <path class="cell" data-c="5" data-label="56 98" data-ls="s" transform="translate(56 98) rotate(-24) scale(1.35)" d="M0 -17 L5 -6 L15 -9 L10 1 L17 6 L6 7 L3 17 L0 9 L-3 17 L-6 7 L-17 6 L-10 1 L-15 -9 L-5 -6 Z"/>
+  <path class="cell" data-c="9" data-label="464 62" data-ls="s" transform="translate(464 62) rotate(32) scale(1.1)" d="M0 -17 L5 -6 L15 -9 L10 1 L17 6 L6 7 L3 17 L0 9 L-3 17 L-6 7 L-17 6 L-10 1 L-15 -9 L-5 -6 Z"/>
+  <path class="cell" data-c="5" data-label="562 236" data-ls="s" transform="translate(562 236) rotate(22) scale(1.2)" d="M0 -17 L5 -6 L15 -9 L10 1 L17 6 L6 7 L3 17 L0 9 L-3 17 L-6 7 L-17 6 L-10 1 L-15 -9 L-5 -6 Z"/>
+
+  <!-- BACK HAIR -->
+  <path class="cell" data-c="4" data-label="146 322" data-ls="s" d="M300 120 C210 122 166 184 160 262 C154 330 124 364 108 436 C90 514 98 612 46 760 L554 760 C502 612 510 514 492 436 C476 364 446 330 440 262 C434 184 390 122 300 120 Z"/>
+  <path class="cell" data-c="3" data-label="158 374" data-ls="s" d="M150 340 C116 414 118 490 88 576 C72 624 52 690 22 760 L98 760 C118 682 148 614 162 548 C176 480 158 414 184 356 Z"/>
+  <path class="cell" data-c="3" data-label="443 374" data-ls="s" d="M450 340 C484 414 482 490 512 576 C528 624 548 690 578 760 L502 760 C482 682 452 614 438 548 C424 480 442 414 416 356 Z"/>
+  <path class="cell" data-c="5" data-label="137 455" data-ls="s" d="M132 430 C106 520 88 630 58 760 L80 760 C104 646 126 540 150 454 Z"/>
+  <path class="cell" data-c="5" data-label="464 455" data-ls="s" d="M468 430 C494 520 512 630 542 760 L520 760 C496 646 474 540 450 454 Z"/>
+
+  <!-- FOX EARS -->
+  <path class="cell" data-c="3" data-label="197 86" data-ls="s" d="M202 180 C180 148 176 102 190 68 C224 84 256 116 282 154 Z"/>
+  <path class="cell" data-c="7" data-label="222 134" data-ls="s" d="M208 164 C197 140 195 114 201 94 C223 106 242 126 260 148 Z"/>
+  <path class="cell" data-c="3" data-label="404 86" data-ls="s" d="M398 180 C420 148 424 102 410 68 C376 84 344 116 318 154 Z"/>
+  <path class="cell" data-c="7" data-label="377 134" data-ls="s" d="M392 164 C403 140 405 114 399 94 C377 106 358 126 340 148 Z"/>
+
+  <!-- SKIN -->
+  <path class="cell" data-c="6" data-label="174 516" d="M276 370 L276 438 C250 446 212 452 178 468 C142 484 124 512 130 552 C142 580 196 594 248 606 L300 652 L352 606 C404 594 458 580 470 552 C476 512 458 484 422 468 C386 452 350 446 324 438 L324 370 Z"/>
+  <path class="cell" data-c="7" data-label="300 402" data-ls="s" d="M278 384 C292 398 308 398 322 384 L323 402 C312 414 288 414 277 402 Z"/>
+
+  <!-- KIMONO -->
+  <path class="cell" data-c="3" data-label="236 650" d="M118 556 C162 562 224 578 270 600 C284 628 292 662 296 696 L300 760 L52 760 C72 686 94 616 118 556 Z"/>
+  <path class="cell" data-c="3" data-label="366 650" d="M482 556 C438 562 376 578 330 600 C316 628 308 662 304 696 L300 760 L548 760 C528 686 506 616 482 556 Z"/>
+  <path class="cell" data-c="4" data-label="125 653" data-ls="s" d="M118 556 C138 608 148 680 150 760 L106 760 C106 680 104 614 118 556 Z"/>
+  <path class="cell" data-c="4" data-label="475 653" data-ls="s" d="M482 556 C462 608 452 680 450 760 L494 760 C494 680 496 614 482 556 Z"/>
+  <path class="cell" data-c="5" data-label="178 678" data-ls="s" d="M190 590 C174 646 160 704 156 760 L178 760 C182 704 194 646 208 598 Z"/>
+  <path class="cell" data-c="5" data-label="422 678" data-ls="s" d="M410 590 C426 646 440 704 444 760 L422 760 C418 704 406 646 392 598 Z"/>
+  <path class="cell" data-c="9" data-label="190 588" data-ls="xs" d="M118 556 C162 562 224 578 270 600 L264 614 C218 592 162 578 112 572 Z"/>
+  <path class="cell" data-c="9" data-label="410 588" data-ls="xs" d="M482 556 C438 562 376 578 330 600 L336 614 C382 592 438 578 488 572 Z"/>
+  <path class="cell" data-c="2" data-label="276 634" data-ls="s" d="M270 592 C284 610 296 640 302 674 L288 680 C280 648 262 618 246 600 Z"/>
+  <path class="cell" data-c="2" data-label="324 634" data-ls="s" d="M330 592 C316 610 304 640 298 674 L312 680 C320 648 338 618 354 600 Z"/>
+  <path class="cell" data-c="8" data-label="110 744" data-ls="s" d="M68 678 C130 691 220 698 300 698 L300 760 L50 760 Z"/>
+  <path class="cell" data-c="8" data-label="490 744" data-ls="s" d="M532 678 C470 691 380 698 300 698 L300 760 L550 760 Z"/>
+  <path class="cell" data-c="9" data-label="160 720" data-ls="s" d="M62 702 C190 726 410 726 538 702 L542 718 C410 744 190 744 58 718 Z"/>
+  <circle class="cell" data-c="9" data-label="300 722" data-ls="s" cx="300" cy="722" r="19"/>
+
+  <!-- FACE -->
+  <path class="cell" data-c="6" data-label="300 373" data-ls="s" d="M300 388 C280 383 250 356 236 312 C224 280 222 248 230 218 C250 194 276 184 300 184 C324 184 350 194 370 218 C378 248 376 280 364 312 C350 356 320 383 300 388 Z"/>
+  <path class="cell" data-c="2" data-label="246 300" data-ls="xs" d="M238 298 C250 280 272 278 288 293 C279 314 254 322 240 309 Z"/>
+  <ellipse class="cell" data-c="9" data-label="265 299" data-ls="xs" cx="263" cy="301" rx="11" ry="14.5"/>
+  <path class="cell" data-c="2" data-label="354 300" data-ls="xs" d="M362 298 C350 280 328 278 312 293 C321 314 346 322 360 309 Z"/>
+  <ellipse class="cell" data-c="9" data-label="335 299" data-ls="xs" cx="337" cy="301" rx="11" ry="14.5"/>
+  <path class="cell" data-c="5" data-label="300 357" data-ls="xs" d="M284 352 C292 348 298 350 300 352 C302 350 308 348 316 352 C310 363 292 363 284 352 Z"/>
+
+  <!-- FRONT HAIR -->
+  <path class="cell" data-c="4" data-label="215 182" data-ls="xs" d="M300 134 C250 135 206 164 192 224 C189 238 188 250 188 264 C198 232 220 202 254 184 C270 176 286 158 300 146 Z"/>
+  <path class="cell" data-c="4" data-label="386 182" data-ls="xs" d="M300 134 C350 135 394 164 408 224 C411 238 412 250 412 264 C402 232 380 202 346 184 C330 176 314 158 300 146 Z"/>
+  <path class="cell" data-c="3" data-label="222 242" data-ls="s" d="M300 146 C250 150 204 186 188 248 C184 278 192 306 204 336 C206 306 218 278 236 258 C256 238 282 202 300 146 Z"/>
+  <path class="cell" data-c="4" data-label="270 228" data-ls="s" d="M302 146 C284 170 260 206 252 240 C248 256 254 270 266 278 C264 260 274 242 284 226 C294 208 300 182 302 146 Z"/>
+  <path class="cell" data-c="3" data-label="322 234" data-ls="s" d="M300 146 C310 174 328 208 334 242 C336 260 330 274 318 284 C322 264 314 244 306 226 C298 206 298 176 300 146 Z"/>
+  <path class="cell" data-c="3" data-label="378 242" data-ls="s" d="M300 146 C350 150 396 186 412 248 C416 278 408 306 396 336 C394 306 382 278 364 258 C344 238 318 202 300 146 Z"/>
+  <path class="cell" data-c="5" data-label="236 206" data-ls="xs" d="M282 164 C250 182 222 208 208 244 C222 222 248 198 282 164 Z"/>
+  <path class="cell" data-c="5" data-label="365 206" data-ls="xs" d="M318 164 C350 182 378 208 392 244 C378 222 352 198 318 164 Z"/>
+  <path class="cell" data-c="3" data-label="216 362" data-ls="s" d="M196 232 C188 286 200 338 212 380 C220 410 224 440 214 470 C234 444 244 402 236 358 C232 328 228 292 232 250 C214 250 204 242 196 232 Z"/>
+  <path class="cell" data-c="3" data-label="384 362" data-ls="s" d="M404 232 C412 286 400 338 388 380 C380 410 376 440 386 470 C366 444 356 402 364 358 C368 328 372 292 368 250 C386 250 396 242 404 232 Z"/>
+
+  <!-- KANZASHI -->
+  <g class="cell" data-c="9" data-label="206 212" data-ls="xs">
+    <circle cx="196" cy="204" r="10"/><circle cx="208" cy="212" r="10"/><circle cx="204" cy="226" r="10"/><circle cx="188" cy="226" r="10"/><circle cx="184" cy="212" r="10"/>
+  </g>
+  <g class="cell" data-c="2" data-label="404 209" data-ls="s">
+    <circle cx="405" cy="199" r="9"/><circle cx="415" cy="206" r="9"/><circle cx="412" cy="218" r="9"/><circle cx="398" cy="218" r="9"/><circle cx="395" cy="206" r="9"/>
+  </g>
+
+  <!-- INK & FINISH OVERLAY -->
+  <g class="ink-overlay" aria-hidden="true">
+    <!-- ear fluff -->
+    <path class="ln" d="M204 148 C208 130 222 118 240 116"/>
+    <path class="ln" d="M396 148 C392 130 378 118 360 116"/>
+    <path class="ln" d="M221 145 C226 136 236 132 245 134"/>
+    <path class="ln" d="M379 145 C374 136 364 132 355 134"/>
+
+    <!-- collarbones -->
+    <path class="ln" d="M234 476 C256 486 278 487 295 480"/>
+    <path class="ln" d="M366 476 C344 486 322 487 305 480"/>
+    <path class="ln" d="M288 438 C288 448 289 456 291 462"/>
+    <path class="ln" d="M312 438 C312 448 311 456 309 462"/>
+
+    <!-- blush -->
+    <ellipse cx="250" cy="342" rx="15" ry="6.5" fill="#F48F98" opacity=".5" stroke="none"/>
+    <ellipse cx="350" cy="342" rx="15" ry="6.5" fill="#F48F98" opacity=".5" stroke="none"/>
+
+    <!-- brows -->
+    <path class="ln thin" d="M238 271 C252 262 272 262 286 268"/>
+    <path class="ln thin" d="M362 271 C348 262 328 262 314 268"/>
+
+    <!-- eyes: lashes, pupils, glints -->
+    <path d="M233 292 C250 273 277 275 292 289 C282 283 257 279 240 296 Z" fill="#241726"/>
+    <path d="M367 292 C350 273 323 275 308 289 C318 283 343 279 360 296 Z" fill="#241726"/>
+    <path class="ln thin" d="M244 314 C258 322 276 320 284 311"/>
+    <path class="ln thin" d="M356 314 C342 322 324 320 316 311"/>
+    <path class="ln" d="M236 291 L226 285"/>
+    <path class="ln" d="M364 291 L374 285"/>
+    <ellipse cx="263" cy="302" rx="4.8" ry="8" fill="#241726" stroke="none"/>
+    <ellipse cx="337" cy="302" rx="4.8" ry="8" fill="#241726" stroke="none"/>
+    <circle cx="267" cy="296" r="3.3" fill="#FFF8EC" stroke="none"/>
+    <circle cx="333" cy="296" r="3.3" fill="#FFF8EC" stroke="none"/>
+    <circle cx="259" cy="308" r="1.7" fill="#FFF8EC" stroke="none"/>
+    <circle cx="341" cy="308" r="1.7" fill="#FFF8EC" stroke="none"/>
+
+    <!-- nose, mouth, beauty mark -->
+    <path class="ln thin" d="M300 318 C298 323 301 327 306 327"/>
+    <path class="ln thin" d="M281 351 C290 356 294 360 300 360 C306 360 310 356 319 351"/>
+    <path class="ln thin" d="M293 365 C297 367 303 367 307 365"/>
+    <circle cx="352" cy="327" r="1.5" fill="#241726" stroke="none"/>
+
+    <!-- hair strands -->
+    <path class="ln thin" d="M300 148 C262 176 222 212 204 318"/>
+    <path class="ln thin" d="M300 148 C320 186 332 234 322 272"/>
+    <path class="ln thin" d="M300 148 C348 176 384 214 398 318"/>
+    <path class="ln thin" d="M142 352 C114 430 116 510 82 610"/>
+    <path class="ln thin" d="M458 352 C486 430 484 510 518 610"/>
+    <path class="ln thin" d="M118 470 C100 540 78 640 56 742"/>
+    <path class="ln thin" d="M482 470 C500 540 522 640 544 742"/>
+    <path class="ln thin" d="M214 250 C216 310 226 370 216 448"/>
+    <path class="ln thin" d="M386 250 C384 310 374 370 384 448"/>
+
+    <!-- kimono fold accents -->
+    <path class="ln thin" d="M138 588 C150 644 158 700 160 752"/>
+    <path class="ln thin" d="M462 588 C450 644 442 700 440 752"/>
+    <path class="ln thin" d="M214 620 C204 666 196 712 194 752"/>
+    <path class="ln thin" d="M386 620 C396 666 404 712 406 752"/>
+    <path class="ln thin" d="M76 690 C196 711 404 711 524 690"/>
+    <circle class="ln thin" cx="300" cy="722" r="10"/>
+
+    <!-- kanzashi centers -->
+    <circle cx="196" cy="216" r="6.5" fill="#C92C4A" stroke="#241726" stroke-width="2.2"/>
+    <circle cx="405" cy="210" r="6" fill="#F3AD45" stroke="#241726" stroke-width="2.2"/>
+    <path class="ln" d="M187 214 L160 194"/>
+    <path class="ln" d="M414 208 L443 184"/>
+    <path class="ln" d="M186 228 C186 236 190 242 196 246"/>
+    <path class="ln" d="M404 222 C404 229 400 235 395 238"/>
+    <circle cx="196" cy="249" r="3.2" fill="#F3AD45" stroke="#241726" stroke-width="1.6"/>
+    <circle cx="394" cy="241" r="3" fill="#F3AD45" stroke="#241726" stroke-width="1.6"/>
+  </g>
+</svg>

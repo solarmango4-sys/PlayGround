@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" class="art-svg" role="img" aria-label="Starlit Siren — a violet-haired sea muse in a moonlit tide">
+  <!-- SKY -->
+  <rect class="cell" data-c="1" data-label="44 52" x="0" y="0" width="600" height="760"/>
+
+  <!-- HALO & PEARL MOON -->
+  <circle class="cell" data-c="4" data-label="112 92" data-ls="s" cx="300" cy="252" r="252"/>
+  <circle class="cell" data-c="6" data-label="112 284" cx="300" cy="252" r="220"/>
+
+  <!-- STARS -->
+  <path class="cell" data-c="9" data-label="58 90" data-ls="s" d="M58 78 Q58 90 70 90 Q58 90 58 102 Q58 90 46 90 Q58 90 58 78 Z"/>
+  <path class="cell" data-c="9" data-label="544 72" data-ls="s" d="M544 59 Q544 72 557 72 Q544 72 544 85 Q544 72 531 72 Q544 72 544 59 Z"/>
+  <path class="cell" data-c="9" data-label="564 444" data-ls="s" d="M564 433 Q564 444 575 444 Q564 444 564 455 Q564 444 553 444 Q564 444 564 433 Z"/>
+  <path class="cell" data-c="9" data-label="36 338" data-ls="s" d="M36 326 Q36 338 48 338 Q36 338 36 350 Q36 338 24 338 Q36 338 36 326 Z"/>
+
+  <!-- BUBBLES -->
+  <circle class="cell" data-c="3" data-label="72 212" data-ls="s" cx="72" cy="212" r="14"/>
+  <circle class="cell" data-c="7" data-label="524 156" data-ls="s" cx="524" cy="156" r="16"/>
+  <circle class="cell" data-c="3" data-label="558 326" data-ls="xs" cx="558" cy="326" r="11"/>
+  <circle class="cell" data-c="7" data-label="56 408" data-ls="xs" cx="56" cy="408" r="11"/>
+
+  <!-- CORAL -->
+  <path class="cell" data-c="5" data-label="34 550" data-ls="s" d="M18 566 C12 544 6 522 4 496 C20 512 28 534 32 556 C32 526 40 500 56 476 C58 504 52 534 44 564 C58 548 72 538 94 532 C82 552 64 570 44 582 Z"/>
+  <path class="cell" data-c="5" data-label="566 550" data-ls="s" d="M582 566 C588 544 594 522 596 496 C580 512 572 534 568 556 C568 526 560 500 544 476 C542 504 548 534 556 564 C542 548 528 538 506 532 C518 552 536 570 556 582 Z"/>
+
+  <!-- WAVES -->
+  <path class="cell" data-c="2" data-label="28 613" data-ls="s" d="M0 604 C22 584 50 582 74 596 C58 604 50 620 52 640 C38 626 20 620 0 624 Z"/>
+  <path class="cell" data-c="2" data-label="26 682" data-ls="s" d="M0 662 C30 642 64 648 90 670 C72 678 62 694 60 714 C40 698 20 694 0 700 Z"/>
+  <path class="cell" data-c="2" data-label="572 613" data-ls="s" d="M600 604 C578 584 550 582 526 596 C542 604 550 620 548 640 C562 626 580 620 600 624 Z"/>
+  <path class="cell" data-c="2" data-label="574 682" data-ls="s" d="M600 662 C570 642 536 648 510 670 C528 678 538 694 540 714 C560 698 580 694 600 700 Z"/>
+
+  <!-- FIN EARS -->
+  <path class="cell" data-c="7" data-label="158 276" data-ls="s" d="M214 238 C180 226 146 226 108 244 C128 262 142 276 148 300 C134 300 120 306 108 318 C132 322 152 322 168 334 C184 316 198 304 218 300 Z"/>
+  <path class="cell" data-c="7" data-label="442 276" data-ls="s" d="M386 238 C420 226 454 226 492 244 C472 262 458 276 452 300 C466 300 480 306 492 318 C468 322 448 322 432 334 C416 316 402 304 382 300 Z"/>
+
+  <!-- BACK HAIR -->
+  <path class="cell" data-c="4" data-label="197 392" data-ls="xs" d="M300 122 C214 124 172 184 166 260 C160 326 128 358 108 434 C88 512 82 608 94 684 L118 760 L482 760 L506 684 C518 608 512 512 492 434 C472 358 440 326 434 260 C428 184 386 122 300 122 Z"/>
+
+  <!-- FLOWING HAIR -->
+  <path class="cell" data-c="8" data-label="130 730" data-ls="s" d="M164 280 C130 340 148 396 116 454 C88 504 66 552 86 604 C100 642 134 660 118 708 C110 730 98 748 94 760 L156 760 C152 726 158 696 148 664 C138 634 118 610 132 570 C148 526 186 498 182 448 C178 404 158 366 178 318 Z"/>
+  <path class="cell" data-c="8" data-label="470 730" data-ls="s" d="M436 280 C470 340 452 396 484 454 C512 504 534 552 514 604 C500 642 466 660 482 708 C490 730 502 748 506 760 L444 760 C448 726 442 696 452 664 C462 634 482 610 468 570 C452 526 414 498 418 448 C422 404 442 366 422 318 Z"/>
+  <path class="cell" data-c="7" data-label="134 498" data-ls="s" d="M158 322 C136 372 154 426 130 478 C108 524 90 558 98 604 C104 634 124 656 114 704 C138 668 118 636 118 604 C118 562 140 530 158 490 C180 444 158 388 172 340 Z"/>
+  <path class="cell" data-c="7" data-label="466 498" data-ls="s" d="M442 322 C464 372 446 426 470 478 C492 524 510 558 502 604 C496 634 476 656 486 704 C462 668 482 636 482 604 C482 562 460 530 442 490 C420 444 442 388 428 340 Z"/>
+  <path class="cell" data-c="3" data-label="98 560" data-ls="xs" d="M122 432 C108 476 88 518 92 562 C94 584 104 600 104 620 C102 596 100 582 102 560 C108 522 130 478 142 448 Z"/>
+  <path class="cell" data-c="3" data-label="502 560" data-ls="xs" d="M478 432 C492 476 512 518 508 562 C506 584 496 600 496 620 C498 596 500 582 498 560 C492 522 470 478 458 448 Z"/>
+
+  <!-- SKIN -->
+  <path class="cell" data-c="6" data-label="172 514" d="M276 370 L276 438 C250 446 212 452 178 468 C142 484 124 512 130 552 C144 584 200 600 246 612 L300 650 L354 612 C400 600 456 584 470 552 C476 512 458 484 422 468 C386 452 350 446 324 438 L324 370 Z"/>
+  <path class="cell" data-c="5" data-label="300 400" data-ls="s" d="M278 384 C292 398 308 398 322 384 L323 402 C312 414 288 414 277 402 Z"/>
+  <g class="cell" data-c="6" data-label="300 478" data-ls="xs">
+    <circle cx="266" cy="452" r="5"/><circle cx="276" cy="463" r="5.5"/><circle cx="288" cy="472" r="6"/><circle cx="300" cy="476" r="7"/><circle cx="312" cy="472" r="6"/><circle cx="324" cy="463" r="5.5"/><circle cx="334" cy="452" r="5"/>
+  </g>
+
+  <!-- MERMAID BODICE -->
+  <path class="cell" data-c="2" data-label="186 710" data-ls="s" d="M130 556 C170 578 226 592 262 600 C280 604 293 618 300 634 C307 618 320 604 338 600 C374 592 430 578 470 556 C486 612 468 660 448 700 C436 724 456 744 474 760 L126 760 C144 744 164 724 152 700 C132 660 114 612 130 556 Z"/>
+  <path class="cell" data-c="5" data-label="204 606" data-ls="s" d="M146 566 C178 564 226 576 266 596 C260 620 242 640 212 646 C180 638 158 614 148 586 Z"/>
+  <path class="cell" data-c="5" data-label="396 606" data-ls="s" d="M454 566 C422 564 374 576 334 596 C340 620 358 640 388 646 C420 638 442 614 452 586 Z"/>
+  <path class="cell" data-c="9" data-label="210 657" data-ls="xs" d="M168 640 C220 656 380 656 432 640 L437 658 C380 675 220 675 163 658 Z"/>
+  <path class="cell" data-c="3" data-label="300 698" data-ls="s" d="M270 668 C286 674 314 674 330 668 C326 694 320 718 312 744 L288 744 C280 718 274 694 270 668 Z"/>
+
+  <!-- FACE -->
+  <path class="cell" data-c="6" data-label="300 373" data-ls="s" d="M300 388 C280 383 250 356 236 312 C224 280 222 248 230 218 C250 194 276 184 300 184 C324 184 350 194 370 218 C378 248 376 280 364 312 C350 356 320 383 300 388 Z"/>
+  <path class="cell" data-c="6" data-label="246 300" data-ls="xs" d="M238 298 C250 280 272 278 288 293 C279 314 254 322 240 309 Z"/>
+  <ellipse class="cell" data-c="3" data-label="265 299" data-ls="xs" cx="263" cy="301" rx="11" ry="14.5"/>
+  <path class="cell" data-c="6" data-label="354 300" data-ls="xs" d="M362 298 C350 280 328 278 312 293 C321 314 346 322 360 309 Z"/>
+  <ellipse class="cell" data-c="3" data-label="335 299" data-ls="xs" cx="337" cy="301" rx="11" ry="14.5"/>
+  <path class="cell" data-c="5" data-label="300 357" data-ls="xs" d="M284 352 C292 348 298 350 300 352 C302 350 308 348 316 352 C310 363 292 363 284 352 Z"/>
+
+  <!-- FRONT HAIR -->
+  <path class="cell" data-c="4" data-label="214 183" data-ls="xs" d="M300 134 C250 135 206 164 192 224 C189 238 188 250 188 264 C198 232 220 202 254 184 C270 176 286 158 300 146 Z"/>
+  <path class="cell" data-c="4" data-label="386 183" data-ls="xs" d="M300 134 C350 135 394 164 408 224 C411 238 412 250 412 264 C402 232 380 202 346 184 C330 176 314 158 300 146 Z"/>
+  <path class="cell" data-c="8" data-label="234 236" data-ls="s" d="M300 146 C250 150 204 186 188 248 C184 278 192 306 204 336 C206 306 218 278 236 258 C256 238 282 202 300 146 Z"/>
+  <path class="cell" data-c="4" data-label="268 234" data-ls="s" d="M302 146 C284 170 260 206 252 240 C248 256 254 270 266 278 C264 260 274 242 284 226 C294 208 300 182 302 146 Z"/>
+  <path class="cell" data-c="8" data-label="322 238" data-ls="s" d="M300 146 C310 174 328 208 334 242 C336 260 330 274 318 284 C322 264 314 244 306 226 C298 206 298 176 300 146 Z"/>
+  <path class="cell" data-c="8" data-label="378 242" data-ls="s" d="M300 146 C350 150 396 186 412 248 C416 278 408 306 396 336 C394 306 382 278 364 258 C344 238 318 202 300 146 Z"/>
+  <path class="cell" data-c="7" data-label="236 206" data-ls="xs" d="M282 164 C250 182 222 208 208 244 C222 222 248 198 282 164 Z"/>
+  <path class="cell" data-c="7" data-label="365 206" data-ls="xs" d="M318 164 C350 182 378 208 392 244 C378 222 352 198 318 164 Z"/>
+  <path class="cell" data-c="8" data-label="218 390" data-ls="s" d="M196 232 C186 290 204 344 216 392 C224 426 214 456 196 476 C224 468 246 432 240 388 C236 350 228 300 232 250 C214 250 204 242 196 232 Z"/>
+  <path class="cell" data-c="8" data-label="382 390" data-ls="s" d="M404 232 C414 290 396 344 384 392 C376 426 386 456 404 476 C376 468 354 432 360 388 C364 350 372 300 368 250 C386 250 396 242 404 232 Z"/>
+
+  <!-- PEARL TIARA -->
+  <path class="cell" data-c="9" data-label="258 168" data-ls="xs" d="M232 172 C256 148 280 138 300 138 C320 138 344 148 368 172 L360 184 C340 164 320 154 300 154 C280 154 260 164 240 184 Z"/>
+  <ellipse class="cell" data-c="3" data-label="300 183" data-ls="xs" cx="300" cy="180" rx="10" ry="13"/>
+
+  <!-- INK & FINISH OVERLAY -->
+  <g class="ink-overlay" aria-hidden="true">
+    <!-- fin rays -->
+    <path class="ln thin" d="M204 252 C176 248 148 250 124 254"/>
+    <path class="ln thin" d="M202 264 C176 266 152 274 134 288"/>
+    <path class="ln thin" d="M204 278 C184 284 170 296 160 312"/>
+    <path class="ln thin" d="M396 252 C424 248 452 250 476 254"/>
+    <path class="ln thin" d="M398 264 C424 266 448 274 466 288"/>
+    <path class="ln thin" d="M396 278 C416 284 430 296 440 312"/>
+
+    <!-- collarbones -->
+    <path class="ln" d="M234 476 C256 486 278 487 295 480"/>
+    <path class="ln" d="M366 476 C344 486 322 487 305 480"/>
+
+    <!-- blush -->
+    <ellipse cx="250" cy="342" rx="15" ry="6.5" fill="#F48F98" opacity=".5" stroke="none"/>
+    <ellipse cx="350" cy="342" rx="15" ry="6.5" fill="#F48F98" opacity=".5" stroke="none"/>
+
+    <!-- brows -->
+    <path class="ln thin" d="M238 271 C252 262 272 262 286 268"/>
+    <path class="ln thin" d="M362 271 C348 262 328 262 314 268"/>
+
+    <!-- eyes -->
+    <path d="M233 292 C250 273 277 275 292 289 C282 283 257 279 240 296 Z" fill="#241726"/>
+    <path d="M367 292 C350 273 323 275 308 289 C318 283 343 279 360 296 Z" fill="#241726"/>
+    <path class="ln thin" d="M244 314 C258 322 276 320 284 311"/>
+    <path class="ln thin" d="M356 314 C342 322 324 320 316 311"/>
+    <path class="ln" d="M236 291 L226 285"/>
+    <path class="ln" d="M364 291 L374 285"/>
+    <ellipse cx="263" cy="302" rx="4.8" ry="8" fill="#241726" stroke="none"/>
+    <ellipse cx="337" cy="302" rx="4.8" ry="8" fill="#241726" stroke="none"/>
+    <circle cx="267" cy="296" r="3.3" fill="#FFF8EC" stroke="none"/>
+    <circle cx="333" cy="296" r="3.3" fill="#FFF8EC" stroke="none"/>
+    <circle cx="259" cy="308" r="1.7" fill="#FFF8EC" stroke="none"/>
+    <circle cx="341" cy="308" r="1.7" fill="#FFF8EC" stroke="none"/>
+
+    <!-- nose & mouth -->
+    <path class="ln thin" d="M300 318 C298 323 301 327 306 327"/>
+    <path class="ln thin" d="M281 351 C290 356 294 360 300 360 C306 360 310 356 319 351"/>
+    <path class="ln thin" d="M293 365 C297 367 303 367 307 365"/>
+
+    <!-- hair strands -->
+    <path class="ln thin" d="M300 148 C262 176 222 212 204 318"/>
+    <path class="ln thin" d="M300 148 C320 188 334 246 326 278"/>
+    <path class="ln thin" d="M300 148 C348 176 384 214 398 318"/>
+    <path class="ln thin" d="M154 300 C126 350 146 402 116 460 C92 506 80 548 90 592"/>
+    <path class="ln thin" d="M446 300 C474 350 454 402 484 460 C508 506 520 548 510 592"/>
+    <path class="ln thin" d="M116 478 C98 522 92 560 102 604 C110 636 126 654 116 696"/>
+    <path class="ln thin" d="M484 478 C502 522 508 560 498 604 C490 636 474 654 484 696"/>
+    <path class="ln thin" d="M214 250 C214 312 228 360 226 414"/>
+    <path class="ln thin" d="M386 250 C386 312 372 360 374 414"/>
+
+    <!-- bubble highlights -->
+    <path d="M65 205 C67 201 71 199 75 199" fill="none" stroke="#FFF6E8" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M516 146 C519 141 524 139 529 139" fill="none" stroke="#FFF6E8" stroke-width="2.8" stroke-linecap="round"/>
+
+    <!-- shell ridges -->
+    <path class="ln thin" d="M160 590 C186 596 214 612 232 640"/>
+    <path class="ln thin" d="M172 578 C200 586 228 604 246 632"/>
+    <path class="ln thin" d="M440 590 C414 596 386 612 368 640"/>
+    <path class="ln thin" d="M428 578 C400 586 372 604 354 632"/>
+    <path class="ln thin" d="M176 602 C190 612 200 626 206 642"/>
+    <path class="ln thin" d="M424 602 C410 612 400 626 394 642"/>
+
+    <!-- bodice details -->
+    <path class="ln thin" d="M212 678 C214 704 220 728 232 752"/>
+    <path class="ln thin" d="M388 678 C386 704 380 728 368 752"/>
+    <path class="ln thin" d="M300 678 V740"/>
+    <circle cx="300" cy="660" r="5" fill="#FFF0DE" stroke="#241726" stroke-width="1.8"/>
+    <circle cx="266" cy="651" r="2.2" fill="#FFF0DE" stroke="none"/>
+    <circle cx="282" cy="655" r="2.2" fill="#FFF0DE" stroke="none"/>
+    <circle cx="318" cy="655" r="2.2" fill="#FFF0DE" stroke="none"/>
+    <circle cx="334" cy="651" r="2.2" fill="#FFF0DE" stroke="none"/>
+
+    <!-- tiara pearls -->
+    <circle cx="250" cy="177" r="3.8" fill="#FFF0DE" stroke="#241726" stroke-width="1.4"/>
+    <circle cx="270" cy="165" r="3.8" fill="#FFF0DE" stroke="#241726" stroke-width="1.4"/>
+    <circle cx="330" cy="165" r="3.8" fill="#FFF0DE" stroke="#241726" stroke-width="1.4"/>
+    <circle cx="350" cy="177" r="3.8" fill="#FFF0DE" stroke="#241726" stroke-width="1.4"/>
+    <path class="ln thin" d="M290 194 L286 204 M310 194 L314 204"/>
+    <circle cx="286" cy="207" r="3" fill="#FFC857" stroke="#241726" stroke-width="1.2"/>
+    <circle cx="314" cy="207" r="3" fill="#FFC857" stroke="#241726" stroke-width="1.2"/>
+
+    <!-- wave curls -->
+    <path class="ln thin" d="M8 614 C22 600 38 596 52 598"/>
+    <path class="ln thin" d="M8 676 C24 662 42 658 58 662"/>
+    <path class="ln thin" d="M592 614 C578 600 562 596 548 598"/>
+    <path class="ln thin" d="M592 676 C576 662 558 658 542 662"/>
+  </g>
+</svg>
